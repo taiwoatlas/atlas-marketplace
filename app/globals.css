@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+  .field { @apply mt-1.5 w-full rounded-xl border-[1.5px] border-line bg-white px-3.5 py-3 text-base; }
+  .lbl { @apply mt-4 block font-label text-xs font-bold uppercase tracking-wide; }
+  .btn { @apply mt-5 inline-block rounded-full bg-gradient-to-br from-primary to-leaf px-5 py-3 font-label text-sm font-bold text-white; }
+  .card { @apply rounded-2xl border border-line bg-white p-5 shadow-[0_8px_24px_rgba(10,90,36,.08)]; }
+}
