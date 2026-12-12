@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { createCompany, logout } from '@/app/actions'
 import { supabaseServer } from '@/lib/supabase/server'
@@ -22,6 +23,7 @@ export default async function Account({ searchParams }: { searchParams: Promise<
         <section key={m.companies.id} className="card border-l-4 border-l-gold">
           <h2 className="font-head text-xl font-bold">{m.companies.legal_name}</h2>
           <p>Your role: {m.role.replace('_', ' ')}. Country: {m.companies.country_code}. Verification: {m.companies.verification_state.replace('_', ' ')}.</p>
+          <Link href={`/account/company/${m.companies.id}`} className="btn">Manage business</Link>
         </section>
       ))}
       {isSeller && !memberships?.length && (
