@@ -21,6 +21,7 @@ export default async function Company({ params, searchParams }: { params: Promis
   return (
     <main className="mx-auto max-w-2xl space-y-4 p-4">
       <Link href="/account" className="text-primary underline">Back to account</Link>
+      <Link href={`/account/company/${id}/listings`} className="btn">Machinery listings</Link>
       {error && <p role="alert" className="font-semibold text-red-700">{error}</p>}
       {notice && <p role="status" className="font-semibold text-primary">{notice}</p>}
       <section className="card">
